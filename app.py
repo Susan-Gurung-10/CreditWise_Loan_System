@@ -56,7 +56,6 @@ with st.sidebar:
     st.metric("Test accuracy", f"{accuracy:.0%}")
     st.write("**Model:** Logistic Regression")
     st.write(f"**Records:** {len(X):,}")
-    st.caption("Demonstration project. Not for real lending decisions.")
 
 st.title("🏦 CreditWise")
 st.markdown("##### Loan approval prediction. Enter the applicant's details below.")
